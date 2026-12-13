@@ -5,7 +5,7 @@
 
 A full-stack web app where customers discover local home-service providers, read reviews, and book appointments.
 
-**Live demo:** https://instafix-home-services-meuh.vercel.app/
+**Live demo:** [https://instafix-home-services-meuh.vercel.app/](https://instafix-home-services-y2uu.vercel.app/)
 
 ## Features
 
